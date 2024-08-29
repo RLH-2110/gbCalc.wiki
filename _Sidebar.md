@@ -1,3 +1,6 @@
+> [!WARNING]
+> Most links are not set yet, and this may be removed since this sidebar might be very redundant
+
 [**Home**](https://github.com/RLH-2110/gbCalc/wiki#gbcalc-overview)  
 
 
