@@ -1,11 +1,11 @@
 # Contains
 
-- vBlank Interupt Handler
-- Cardrige Header
-- Entry Point
-- Endless Loop
-- Main Function
-- Key Update Routine
+- [vBlank Interupt Handler](https://github.com/RLH-2110/gbCalc/wiki/main.asm#vblank-interupt-handler)
+- [Cardrige Header](https://github.com/RLH-2110/gbCalc/wiki/main.asm#cardridge-header)
+- [Entry Point](https://github.com/RLH-2110/gbCalc/wiki/main.asm#entry-point)
+- [Endless Loop](https://github.com/RLH-2110/gbCalc/wiki/main.asm#endless-loop)
+- [Main Function](https://github.com/RLH-2110/gbCalc/wiki/main.asm#main-function)
+- [Key Update Routine](https://github.com/RLH-2110/gbCalc/wiki/main.asm#key-update-routine)
 
 # vBlank Interupt Handler
 
@@ -149,8 +149,7 @@ Probably not the best way to go about it, but it was fun to write ^w^
 
 # Endless Loop
  
-this is covered by this section:
-- vBlank Interupt Handler
+this is covered by the [vBlank Interupt Handler](https://github.com/RLH-2110/gbCalc/wiki/main.asm#vblank-interupt-handler) section:
 
 # Main Function
 
