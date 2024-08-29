@@ -14,7 +14,7 @@ The Source code has been split into multiple files:
 ***hardware.inc***     
  - A file that's not from me, it has more Definitions and Constants, like for hardware registers
  
-***main.asm***    
+[***main.asm***](https://github.com/RLH-2110/gbCalc/wiki/main.asm)    
  - Contains startup logic and the main loop, and the "Main Function"
 
 ***ram.asm***    
