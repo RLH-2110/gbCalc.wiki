@@ -87,7 +87,8 @@ ClearOAM:
   dec b
   jp nz, ClearOAM
 ```
-
+The grapics data is stored in [grapicsROM.asm](https://github.com/RLH-2110/gbCalc/wiki/grapicsROM.asm)  
+  
 Here we initialize some RAM and turn on the screen (we also copy some things into OAM, probably just zeros)
 ```
 ; clear wFinishedWork
