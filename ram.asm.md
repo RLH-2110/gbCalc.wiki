@@ -5,7 +5,10 @@
 
 Overview  
 High Memory  
-...
+Control Variables  
+Normal  
+Temporary  
+Multiplication routine in RAM  
 
 # Overview
 
@@ -41,18 +44,24 @@ wPrintResult = should we call the print routine?
 
 # Normal
 
+these variables save the inputs
 ```
 SECTION "Input Variables", WRAM0
 wCurKeys:: db
 wNewKeys:: db
 ```
+wCurKeys = currently pressed keys
+wNewKeys = new keys that were pressed
 
+These save the state of the cursor
 ```
 section "cursorVariables", WRAM0
 wCursorState:: db ; what section is the cursor in
 wCursorPos:: db ; offset for the cursor used in numbers
 ```
 
+Numbers and flags
+```
 section "numbers", WRAM0
 wNumber0:: dw
 wNumber1:: dw
@@ -65,6 +74,9 @@ wNumber1Negative:: db ; z = positive, nz = negative
 wStoredNumber0:: dw ; nuber stored by the user (init 0)
 wStoredNumber1:: dw ; (unused in this version) number stored by the user (init 0)
 ```
+wStoredNumber0, wStoredNumber1 = numbers used for storeing and retieving numbers by the user. see store.asm  
+wResultError boolean for if we got an error while calculating
+the other "booleans" are not booleans, but the extracted signs. so 0 = positive 1 = negative
 
 # Temporary
 
