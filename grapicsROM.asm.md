@@ -68,7 +68,8 @@ db $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $0
 TilemapEnd::
 ```
 here is what it looks like when loaded:  
-![Screenshot 2024-09-02 111130](https://github.com/user-attachments/assets/1929335f-6b83-4650-a1d0-aae40c61896a)
+![Screenshot 2024-09-02 113624](https://github.com/user-attachments/assets/ac14b9f4-cc3f-4d39-8c49-71e4cd6c3801)
+
 
 
 # Object data
