@@ -1,10 +1,10 @@
 # Contains
 
-Overview  
-vBlank routines  
-Memory Routines 
-Math Routines   
-Other  
+[Overview](https://github.com/RLH-2110/gbCalc/wiki/utility.asm#overview)  
+[vBlank routines](https://github.com/RLH-2110/gbCalc/wiki/utility.asm#vblank-routines)  
+[Memory Routines](https://github.com/RLH-2110/gbCalc/wiki/utility.asm#memory-routines) 
+[Math Routines](https://github.com/RLH-2110/gbCalc/wiki/utility.asm#math-routines)   
+[Other](https://github.com/RLH-2110/gbCalc/wiki/utility.asm#other)  
 
 # Overview
 
