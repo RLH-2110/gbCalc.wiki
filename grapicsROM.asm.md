@@ -7,7 +7,7 @@
 
 # Overview
 
-This file just contains all the graphics data that will be copied into video RAM on initialisation in [main.asm](https://github.com/RLH-2110/gbCalc/wiki/main.asm)  
+This file just contains all the graphics data that will be copied into video RAM on initialisation in [main.asm](https://github.com/RLH-2110/gbCalc/wiki/main.asm#entry-point)  
 
 There are 3 different types of data in this file (the links lead to pan docs)  
 [Tile Data](https://gbdev.io/pandocs/Tile_Data.html)  
@@ -77,4 +77,4 @@ here is what it looks like when loaded:
 Objects::
 ObjectsEnd::
 ```
-This is empty, since we don't use objects, but they are still copied into VRAM if some were to be added. See [main.asm](https://github.com/RLH-2110/gbCalc/wiki/main.asm) 
+This is empty, since we don't use objects, but they are still copied into VRAM if some were to be added. See [main.asm](https://github.com/RLH-2110/gbCalc/wiki/main.asm#entry-point) 
