@@ -1,9 +1,9 @@
 # Contains
 
-Overview
-Tile Data
-Tilemap Data
-Object data
+[Overview](https://github.com/RLH-2110/gbCalc/wiki/grapicsROM.asm#overview)  
+[Tile Data](https://github.com/RLH-2110/gbCalc/wiki/grapicsROM.asm#tile-data)  
+[Tilemap Data](https://github.com/RLH-2110/gbCalc/wiki/grapicsROM.asm#tilemap-data)  
+[Object data](https://github.com/RLH-2110/gbCalc/wiki/grapicsROM.asm#object-data)  
 
 # Overview
 
