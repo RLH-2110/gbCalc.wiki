@@ -1,6 +1,3 @@
-> [!WARNING]
-> This is just a temp file thats still in editing! ITS NOT SPELLCHECKED OR DONE!
-
 # Contains
 
 [Overview](https://github.com/RLH-2110/gbCalc/wiki/ram.asm#overview)  
