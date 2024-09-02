@@ -17,7 +17,7 @@ The Source code has been split into multiple files:
 [***main.asm***](https://github.com/RLH-2110/gbCalc/wiki/main.asm)    
  - Contains startup logic and the main loop, and the "Main Function"
 
-***ram.asm***    
+[***ram.asm***](https://github.com/RLH-2110/gbCalc/wiki/ram.asm)    
  - contains all the variables
 
 [***grapicsROM.asm***](https://github.com/RLH-2110/gbCalc/wiki/grapicsROM.asm) 
