@@ -9,10 +9,10 @@
 
 This file just contains all the graphics data that will be copied into video RAM on initialisation in [main.asm](https://github.com/RLH-2110/gbCalc/wiki/main.asm)  
 
-There are 3 different types of data in this file (the links lead to pan docs)
-[Tile Data](https://gbdev.io/pandocs/Tile_Data.html)
+There are 3 different types of data in this file (the links lead to pan docs)  
+[Tile Data](https://gbdev.io/pandocs/Tile_Data.html)  
 [Tilemap Data](https://gbdev.io/pandocs/Tile_Maps.html)  
-[Object data](https://gbdev.io/pandocs/OAM.html) (Not Used here)  
+[Object data](https://gbdev.io/pandocs/OAM.html) (Not Used here)   
 
 
 # Tile Data
