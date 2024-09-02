@@ -23,7 +23,7 @@ The Source code has been split into multiple files:
 [***grapicsROM.asm***](https://github.com/RLH-2110/gbCalc/wiki/grapicsROM.asm) 
  - contains all the graphics (letters, numbers, ...)
   
-***utility.asm***
+[***utility.asm***](https://github.com/RLH-2110/gbCalc/wiki/utility.asm)
  - contains utility routines, like copying memory, inverting 16 bit registers, ...
  
 ***calc.asm***
