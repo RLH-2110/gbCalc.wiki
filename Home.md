@@ -20,7 +20,7 @@ The Source code has been split into multiple files:
 ***ram.asm***    
  - contains all the variables
 
-***grapicsROM.asm*** 
+[***grapicsROM.asm***](https://github.com/RLH-2110/gbCalc/wiki/grapicsROM.asm) 
  - contains all the graphics (letters, numbers, ...)
   
 ***utility.asm***
