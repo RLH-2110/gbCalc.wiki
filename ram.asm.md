@@ -3,12 +3,12 @@
 
 # Contains
 
-Overview  
-High Memory  
-Control Variables  
-Normal  
-Temporary  
-Multiplication routine in RAM  
+[Overview](https://github.com/RLH-2110/gbCalc/wiki/ram.asm#overview)  
+[High Memory](https://github.com/RLH-2110/gbCalc/wiki/ram.asm#high-memory)  
+[Control Variables](https://github.com/RLH-2110/gbCalc/wiki/ram.asm#control-variables)  
+[Normal](https://github.com/RLH-2110/gbCalc/wiki/ram.asm#normal)  
+[Temporary](https://github.com/RLH-2110/gbCalc/wiki/ram.asm#temporary)  
+[Multiplication routine in RAM](https://github.com/RLH-2110/gbCalc/wiki/ram.asm#multiplication-routine-in-ram)  
 
 # Overview
 
@@ -39,7 +39,7 @@ section "control", WRAM0
 wFinishedWork:: db ; z = finished work, nz = did not finish work
 wPrintResult:: db ; z = do not print, nz = print
 ```
-wFinishedWork = did we finish the work and can enter the main routine?
+wFinishedWork = did we finish the work and can enter the main routine?  
 wPrintResult = should we call the print routine?
 
 # Normal
