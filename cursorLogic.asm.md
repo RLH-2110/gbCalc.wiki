@@ -135,7 +135,7 @@ here is the rest of the routine, it saved the tile map address of the cursor pos
 
 # wCursorState vs wCursorPos 
 
-wCursorState keeps track on what element the cursor is, Like the first sign, the first number, the operator, ...  
+wCursorState keeps track on what element the cursor is, like the first sign, the first number, the operator, ...  
 However, it does not keep track where the cursor is within a number. It can tell you its number0, but not where in number0
 
 wCursorPos tells you where the cursor is inside a number, but it does not tell you what number it is in.
@@ -143,7 +143,7 @@ It's just an offset from the start of the number.
 
 # Routines
 
-Here I list all the routines. all of them except all registers to be free of use.  
+Here I list all the routines. All of them except all registers to be free of use.  
 DE contains the current screen position of the cursor.  
   
 You will often see these routines incrementing the contains of HL, which modifies the tile on screen.  
@@ -178,7 +178,7 @@ CursorSignToggle:
 ```
 
 These routines increment/decrement a digit and wraps around if it over/underflows.  
-It needs to apply the wCursorPos to the tilemap location of the cursor.  
+It needs to apply the wCursorPos to the tile map location of the cursor.  
 `CursorNumberInc`  
 `CursorNumberDec`  
 	
@@ -188,25 +188,24 @@ these routines increment and decrement the Operator and wrap around on over/unde
 `CursorOperatorDec`  
   
   
-These are simple cursor movement routines for everything thats not a number  
+These are simple cursor movement routines for everything that's not a number  
 `CursorLeft`  
 `CursorRight`  
   
   
-There set the position to the left or the right  
+There, set the position to the left or the right  
 `CursorWrapToLeft` ( unused )  
 `CursorWrapToRight`  
   
   
-These routines move the cursor within the number, and if it goes out of the number, it goes to the previous/next cusror state  
+These routines move the cursor within the number, and if it goes out of the number, it goes to the previous/next cursor state  
 `CursorNumberLeft`  
 `CursorNumberRight`  
 
 # CursotSetPosition
 
-> [!WARNING]
-> This is not documented yet, I do that later.
-
+This routine removes the old cursor graphics and draws the new ones.  
+Here is the head of the routine:
 ```
 ; BC:	old cursor pos
 ; DE:	old cursor state  (D is expected to be zero)
@@ -219,7 +218,10 @@ CursotSetPosition:
 	; [CursorArray+CursorState]->CursorData
 	; [CursorData+0] = normal cursor pos 
 	; normal cursor pos + cursor pos = actually cursor pos
+```
 
+We then get the row for the old cursor state to get the old tile map offset
+```
 	ld hl,CursorArray ; base adress
 	sla e
 	add hl,de ; apply offset
@@ -237,7 +239,13 @@ CursotSetPosition:
 	ld e,[hl]
 	inc hl
 	ld d,[hl]
+```
+Here is a graphic:  
+![TableVisualizedSR](https://github.com/user-attachments/assets/29b3f2b8-44ec-4aa1-a0e9-bba6d08b852a)  
+Note: since we address the first element, we don't need to apply any more offsets, so we can just load the old tile map offset into DE.
 
+We then add the old cursor position to the old cursor tile map offset and save the result into HL
+```
 	; add the old cursor pos
 	ld a, d
 	add a,b
@@ -250,7 +258,10 @@ CursotSetPosition:
 	;load into HL
 	ld h,d
 	ld l,e
+```
 
+now we remove the old cursor graphics
+```
 	; HL and DL = the adress of the old cursor pos in the tilemap
 
 	ld bc,cursorOffset ; bc = offset of how much the cursor grapics are away from the cursor position
@@ -280,16 +291,13 @@ CursotSetPosition:
 
 	; set tile to nothing
 	ld [hl],tile_empty
+```
 
 
 
-	;
-	;
-	; the old cursor grapics have been removed, now its time to draw the new ones.
-	;
-	;
-
-
+Now the old graphics have been removed, and we can add the new ones.  
+But first we need to load the new tile map offset and apply the number position!
+```
 	; DE = wCursorState
 	ld d,0
 	ld a,[wCursorState]
@@ -322,10 +330,10 @@ CursotSetPosition:
 	;load into HL
 	ld h,d
 	ld l,e
+```
 
-
-
-
+Now we draw the graphics onto the new position
+```
 	; HL and DL = the adress of the new cursor pos in the tilemap
 
 	ld bc,cursorOffset ; bc = offset of how much the cursor grapics are away from the cursor position
