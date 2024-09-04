@@ -8,8 +8,9 @@ The code may not be the most readable, sometimes just doing it the "fun" way.
 
 The Source code has been split into multiple files:  
 
-***defines.inc***      
- - Contains Definitions/Constants for all other .asm files
+[***defines.inc***](https://github.com/RLH-2110/gbCalc/wiki/defines.inc)
+ - Contains Definitions/Constants for all other .asm files.  
+It's a good thing to **read this first**, so you are prepared if you encounter the defines in other files.
 
 ***hardware.inc***     
  - A file that's not from me, it has more Definitions and Constants, like for hardware registers
