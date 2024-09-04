@@ -1,9 +1,9 @@
 # Contains
 
-Overview  
-Constants  
-Tilemap Indexes  
-Tile defines
+[Overview](https://github.com/RLH-2110/gbCalc/wiki/defines.inc#overview)  
+[Constants](https://github.com/RLH-2110/gbCalc/wiki/defines.inc#constants)  
+[Tilemap Indexes](https://github.com/RLH-2110/gbCalc/wiki/defines.inc#tilemap-indexes)  
+[Tile defines](https://github.com/RLH-2110/gbCalc/wiki/defines.inc#tile-defines)  
 
 # Overview 
 
