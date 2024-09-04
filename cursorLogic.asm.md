@@ -1,11 +1,11 @@
 # Contains
 
-Overview  
-CursorArray  
-CursorHandler  
-wCursorState vs wCursorPos   
-Routines  
-CursotSetPosition  
+[Overview](https://github.com/RLH-2110/gbCalc/wiki/cursorLogic.asm#overview)  
+[CursorArray](https://github.com/RLH-2110/gbCalc/wiki/cursorLogic.asm#cursorarray)  
+[CursorHandler](https://github.com/RLH-2110/gbCalc/wiki/cursorLogic.asm#cursorhandler)  
+[wCursorState vs wCursorPos](https://github.com/RLH-2110/gbCalc/wiki/cursorLogic.asm#wcursorstate-vs-wcursorpos)   
+[Routines](https://github.com/RLH-2110/gbCalc/wiki/cursorLogic.asm#routines)  
+[CursotSetPosition](https://github.com/RLH-2110/gbCalc/wiki/cursorLogic.asm#cursotsetposition)  
 
 # Overview
 
