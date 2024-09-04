@@ -29,7 +29,7 @@ The Source code has been split into multiple files:
 ***calc.asm***
  - contains the logic for finding the right calculation routine and the calculation routines, as well as some related helpers
   
-***cursorLogic.asm***  
+[***cursorLogic.asm***](https://github.com/RLH-2110/gbCalc/wiki/cursorLogic.asm) 
  - contains code for controlling the cursor  
 
 ***doubleDabble.asm*** 
