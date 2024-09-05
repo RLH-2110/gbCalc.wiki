@@ -188,4 +188,4 @@ doubleDabbleCheck:
 
 # Note
 
-there is also a routine to unpack BCD, but its in [utility.asm](https://github.com/RLH-2110/gbCalc/wiki/utility.asm#other)
+there is also a routine to unpack BCD, but it's in [utility.asm](https://github.com/RLH-2110/gbCalc/wiki/utility.asm#other)
