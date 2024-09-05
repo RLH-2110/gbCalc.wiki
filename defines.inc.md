@@ -15,8 +15,8 @@ defines.inc is included in almost all files and is used everywhere. If you see s
 `def screen equ _SCRN0` This aliases _SCRN0 from hardware.inc to screen.  
 `def last_cursor_state equ $04` This saved the last cursor state (i.e. what's the rightmost cursor position) Used in [cursorLogic.asm](https://github.com/RLH-2110/gbCalc/wiki/cursorLogic.asm#routines)  
   
-`def doubleDabbleSize equ $5` How many bytes your double dabble buffer is in bytes. Used in doubleDabble.asm!ADD LINK HERE!  
-`def dd_numberIndex equ $3` This is after what offset in the double dabble buffer we put the number to convert. Used in doubleDabble.asm!ADD LINK HERE!  
+`def doubleDabbleSize equ $5` How many bytes your double dabble buffer is in bytes. Used in [doubleDabble.asm](https://github.com/RLH-2110/gbCalc/wiki/doubleDabble.asm)  
+`def dd_numberIndex equ $3` This is after what offset in the double dabble buffer we put the number to convert. Used in [doubleDabble.asm](https://github.com/RLH-2110/gbCalc/wiki/doubleDabble.asm)  
 
 `def cursorOffset equ $20` How far is the cursor position from the cursor graphics. The graphics are one low above/below the cursor position, so the graphics are 1 row apart from the position, A Row is 20h long. (i.e. what's the rightmost cursor position) Used in [cursorLogic.asm](https://github.com/RLH-2110/gbCalc/wiki/cursorLogic.asm#cursotsetposition) 
 
