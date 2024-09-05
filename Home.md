@@ -9,7 +9,7 @@ The Source code has been split into multiple files:
  - Contains Definitions/Constants for all other .asm files.  
 It's a good thing to **read this first**, so you are prepared if you encounter the defines in other files.
 
-***hardware.inc***     
+[***hardware.inc***](https://github.com/gbdev/hardware.inc)     
  - A file that's not from me, it has more Definitions and Constants, like for hardware registers
  
 [***main.asm***](https://github.com/RLH-2110/gbCalc/wiki/main.asm)    
