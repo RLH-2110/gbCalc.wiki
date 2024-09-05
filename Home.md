@@ -1,7 +1,7 @@
 # GbCalc Overview
 
 GbCalc Is written completely in GBZ80 Assembly  
-The code may not be the most readable, sometimes just doing it the "fun" way.  
+The code may not be the most readable, sometimes I was just doing it the "fun" way.   
 
 The Source code has been split into multiple files:  
 
