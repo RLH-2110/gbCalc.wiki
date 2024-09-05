@@ -1,4 +1,4 @@
-# Contains
+# Table of Contents
 
 [Overview](https://github.com/RLH-2110/gbCalc/wiki/cursorLogic.asm#overview)  
 [CursorArray](https://github.com/RLH-2110/gbCalc/wiki/cursorLogic.asm#cursorarray)  
