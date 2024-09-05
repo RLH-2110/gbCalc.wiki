@@ -33,7 +33,7 @@ It's a good thing to **read this first**, so you are prepared if you encounter t
 [***cursorLogic.asm***](https://github.com/RLH-2110/gbCalc/wiki/cursorLogic.asm) 
  - contains code for controlling the cursor  
 
-***doubleDabble.asm*** 
+[***doubleDabble.asm***](https://github.com/RLH-2110/gbCalc/wiki/doubleDabble.asm) 
  - contains routines to turn wResult into [BCD](https://en.wikipedia.org/wiki/Binary-coded_decimal)
 
 ***numbers.asm***      
