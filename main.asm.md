@@ -191,7 +191,7 @@ After that, we just check every key and execute some routines based on what butt
 > [!WARNING]
 > I just realized that might cause bugs, since we check **EVERY** key, and you can hold down multiple.
 ```
-.noPrint:
+  .noPrint:
 
 	call UpdateKeys
 
@@ -204,6 +204,7 @@ After that, we just check every key and execute some routines based on what butt
     	; pressed!
     	ld e,1
       call CursorHandler
+      jr .InputDone
 
     .CheckDown:
 		  ld a, [wNewKeys]
@@ -213,7 +214,7 @@ After that, we just check every key and execute some routines based on what butt
     	; pressed!
     	ld e,2
       call CursorHandler
-
+      jr .InputDone
 
     .CheckLeft
       ld a, [wNewKeys]
@@ -223,6 +224,7 @@ After that, we just check every key and execute some routines based on what butt
       ; pressed!
       ld e,3
       call CursorHandler
+      jr .InputDone
 
     .CheckRight:
       ld a, [wNewKeys]
@@ -232,6 +234,7 @@ After that, we just check every key and execute some routines based on what butt
       ; pressed!
       ld e,4
       call CursorHandler
+      jr .InputDone
 
     .checkSelect:
       ld a, [wNewKeys]
@@ -240,7 +243,8 @@ After that, we just check every key and execute some routines based on what butt
       
       ; pressed!
       call clearSelectedNumber
-    
+      jr .InputDone
+
     .checkA:
       ld a, [wNewKeys]
       and a, PADF_A
@@ -248,7 +252,7 @@ After that, we just check every key and execute some routines based on what butt
       
       ; pressed!
       call Calculate
-      
+      jr .InputDone
 
     .checkB:
       ld a, [wNewKeys]
@@ -257,7 +261,8 @@ After that, we just check every key and execute some routines based on what butt
       
       ; pressed!
       call StoreVal
-
+      jr .InputDone
+      
     .checkStart:
       ld a, [wNewKeys]
       and a, PADF_START
@@ -265,6 +270,7 @@ After that, we just check every key and execute some routines based on what butt
       
       ; pressed!
       call LoadVal
+      jr .InputDone
 
   .InputDone:
     xor a,a ; a = 0
