@@ -36,7 +36,7 @@ It's a good thing to **read this first**, so you are prepared if you encounter t
 [***doubleDabble.asm***](https://github.com/RLH-2110/gbCalc/wiki/doubleDabble.asm) 
  - contains routines to turn wResult into [BCD](https://en.wikipedia.org/wiki/Binary-coded_decimal)
 
-***numbers.asm***      
+[***numbers.asm***](https://github.com/RLH-2110/gbCalc/wiki/numbers.asm)      
  - contains routines for manipulation of the numbers on screen, like erasing them or displaying them
 
 [***store.asm***](https://github.com/RLH-2110/gbCalc/wiki/store.asm) 
