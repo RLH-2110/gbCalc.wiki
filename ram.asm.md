@@ -1,4 +1,4 @@
-# Contains
+# Table of Contents
 
 [Overview](https://github.com/RLH-2110/gbCalc/wiki/ram.asm#overview)  
 [High Memory](https://github.com/RLH-2110/gbCalc/wiki/ram.asm#high-memory)  
