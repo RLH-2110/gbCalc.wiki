@@ -1,4 +1,4 @@
-# Contains
+# Table of Contents
 
 - [vBlank Interupt Handler](https://github.com/RLH-2110/gbCalc/wiki/main.asm#vblank-interupt-handler)
 - [Cardrige Header](https://github.com/RLH-2110/gbCalc/wiki/main.asm#cardridge-header)
