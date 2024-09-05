@@ -239,7 +239,7 @@ Math_sub:
 
 ```
 
-> [!WARNIGN]
+> [!WARNING]
 > This is incomplete, add the rest later!
 
 # Common Division Routine
