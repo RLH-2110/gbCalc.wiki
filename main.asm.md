@@ -188,8 +188,6 @@ Fist we set wFinishedWork, so we dont get interrupted, and if we need to print a
 ```
 
 After that, we just check every key and execute some routines based on what button we press
-> [!WARNING]
-> I just realized that might cause bugs, since we check **EVERY** key, and you can hold down multiple.
 ```
   .noPrint:
 
