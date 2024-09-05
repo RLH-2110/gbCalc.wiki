@@ -1,8 +1,8 @@
 # Table of Contents
 
-Overview  
-Store
-Load
+[Overview](https://github.com/RLH-2110/gbCalc/wiki/store.asm#Overview)  
+[Store](https://github.com/RLH-2110/gbCalc/wiki/store.asm#store)  
+[Load](https://github.com/RLH-2110/gbCalc/wiki/store.asm#load)
 
 # Overview
 
