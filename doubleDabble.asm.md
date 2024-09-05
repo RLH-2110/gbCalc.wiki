@@ -1,8 +1,9 @@
 # Table of contents
 
-Overview
-The Double Dabble routine
-The subroutines
+[Overview](https://github.com/RLH-2110/gbCalc/wiki/doubleDabble.asm#overview)  
+[The Double Dabble routine](https://github.com/RLH-2110/gbCalc/wiki/doubleDabble.asm#the-double-dabble-routine)  
+[The subroutines](https://github.com/RLH-2110/gbCalc/wiki/doubleDabble.asm#the-subroutines)  
+[Note](https://github.com/RLH-2110/gbCalc/wiki/doubleDabble.asm#note)  
 
 # Overview
 
@@ -184,3 +185,7 @@ doubleDabbleCheck:
 
 	ret
 ```
+
+# Note
+
+there is also a routine to unpack BCD, but its in [utility.asm](https://github.com/RLH-2110/gbCalc/wiki/utility.asm#other)
