@@ -1,12 +1,12 @@
 
 # Table of Contents
 
-Overview  
-validateInput   
-Sign routines  
-Display routines  
-Miselanious  
-ConvertInputs  
+[Overview](https://github.com/RLH-2110/gbCalc/wiki/numbers.asm#overview)  
+[validateInput](https://github.com/RLH-2110/gbCalc/wiki/numbers.asm#validateinput)  
+[Sign routines](https://github.com/RLH-2110/gbCalc/wiki/numbers.asm#sign-routines)  
+[Display routines](https://github.com/RLH-2110/gbCalc/wiki/numbers.asm#display-routines)  
+[Miselanious](https://github.com/RLH-2110/gbCalc/wiki/numbers.asm#mishelanious)  
+[ConvertInputs](https://github.com/RLH-2110/gbCalc/wiki/numbers.asm#convertinputs)  
 
 # Overview
 
