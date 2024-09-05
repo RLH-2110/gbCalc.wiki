@@ -1,4 +1,4 @@
-# Contains
+# Table of Contents
 
 [Overview](https://github.com/RLH-2110/gbCalc/wiki/grapicsROM.asm#overview)  
 [Tile Data](https://github.com/RLH-2110/gbCalc/wiki/grapicsROM.asm#tile-data)  
