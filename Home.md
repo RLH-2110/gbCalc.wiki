@@ -39,7 +39,7 @@ It's a good thing to **read this first**, so you are prepared if you encounter t
 ***numbers.asm***      
  - contains routines for manipulation of the numbers on screen, like erasing them or displaying them
 
-***store.asm*** 
+[***store.asm***](https://github.com/RLH-2110/gbCalc/wiki/store.asm) 
  - handles loading and storing the numbers when pressing B or Select
 
 
