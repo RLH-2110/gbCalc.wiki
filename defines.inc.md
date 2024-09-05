@@ -1,4 +1,4 @@
-# Contains
+# Table of Contents
 
 [Overview](https://github.com/RLH-2110/gbCalc/wiki/defines.inc#overview)  
 [Constants](https://github.com/RLH-2110/gbCalc/wiki/defines.inc#constants)  
