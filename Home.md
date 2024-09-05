@@ -1,8 +1,5 @@
 # GbCalc Overview
 
-> [!WARNING]
-> This Documentation is still in the works, and not complete!
-
 GbCalc Is written completely in GBZ80 Assembly  
 The code may not be the most readable, sometimes just doing it the "fun" way.  
 
@@ -27,7 +24,7 @@ It's a good thing to **read this first**, so you are prepared if you encounter t
 [***utility.asm***](https://github.com/RLH-2110/gbCalc/wiki/utility.asm)
  - contains utility routines, like copying memory, inverting 16 bit registers, ...
  
-***calc.asm***
+[***calc.asm***](https://github.com/RLH-2110/gbCalc/wiki/calc.asm)
  - contains the logic for finding the right calculation routine and the calculation routines, as well as some related helpers
   
 [***cursorLogic.asm***](https://github.com/RLH-2110/gbCalc/wiki/cursorLogic.asm) 
